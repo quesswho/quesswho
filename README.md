@@ -1,6 +1,6 @@
 ## Welcome to my GitHub Profile!
 
-I'm a programmer based in Gothenburg, Sweden, studying Engineering
+Based in Sweden studying Engineering
 Mathematics and Computational Science at Chalmers University of Technology.
 
 My current interest is language models architectures.
